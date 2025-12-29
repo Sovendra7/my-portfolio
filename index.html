@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sovendra Yadav | Portfolio</title>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons (Lucide replacement using SVG inline or FontAwesome) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-effects">
+    <div class="blob purple"></div>
+    <div class="blob cyan delay-2"></div>
+    <div class="blob pink delay-4"></div>
+  </div>
+
+  <main class="container">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="profile-wrapper">
+        <div class="glow"></div>
+        <img src="/images/profile.jpeg" alt="Sovendra Yadav" class="profile-img">
+      </div>
+
+      <h1>Sovendra Yadav</h1>
+      <p class="subtitle">Data Scientist | AI Engineer | ML Specialist</p>
+
+      <div class="socials">
+        <a href="https://github.com/Sovendra7" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/sovendra-yadav-15ab6125b/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:yaduvanshisovendra@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </header>
+
+    <!-- SKILLS -->
+    <section class="section">
+      <h2>Tech Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-card">🐍<span>Python</span></div>
+        <div class="skill-card">🤖<span>Machine Learning</span></div>
+        <div class="skill-card">🧠<span>Deep Learning</span></div>
+        <div class="skill-card">⚡<span>AI</span></div>
+        <div class="skill-card">📊<span>Data Viz</span></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section">
+      <h2>Projects</h2>
+      <p class="muted">2026 – Present</p>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>RAG based AI Teaching Assistant</h3>
+          <p>Intelligent teaching assistant powered by Retrieval-Augmented Generation.</p>
+          <div class="tags">
+            <span>RAG</span><span>NLP</span><span>LLM</span><span>AI</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3>VidSnapAI</h3>
+          <p>AI powered short-form video generator for reels & TikTok.</p>
+          <div class="tags">
+            <span>Computer Vision</span><span>GenAI</span><span>Automation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="card">
+      <h2>About Me</h2>
+      <p>
+        I’m Sovendra Yadav, a Data Scientist passionate about AI, ML, NLP,
+        and Computer Vision. I build intelligent systems that solve real-world problems.
+      </p>
+      <p>
+        From RAG-based assistants to automated content generation,
+        I turn data into impactful AI products.
+      </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="card">
+      <h2 class="center">Get In Touch</h2>
+
+      <form id="contactForm">
+        <div class="grid-2">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+        </div>
+
+        <input type="text" name="subject" placeholder="Subject" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+
+        <button type="submit">
+          <i class="fas fa-paper-plane"></i> Send via Gmail
+        </button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2025 Sovendra Yadav | Built with 💜 HTML, CSS & JS
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
